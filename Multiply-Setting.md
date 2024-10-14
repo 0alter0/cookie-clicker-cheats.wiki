@@ -1,0 +1,1 @@
+The Multiply Setting in Cookie Multiplier only works for about a second or two. I've tried making it last at least three minutes, it doesn't work.
