@@ -1,0 +1,1 @@
+Depending on what the cheat is. If it's actually interesting, yeah.
