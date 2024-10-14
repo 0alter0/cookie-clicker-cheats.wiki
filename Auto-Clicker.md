@@ -1,0 +1,1 @@
+The Auto Clicker isn't made straight from Cookie Clicker, it's just a script that well, auto clicks.
